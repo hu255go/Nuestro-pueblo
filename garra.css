@@ -1,0 +1,66 @@
+#modal:has(#clawGame){width:100vw;max-width:none;height:100dvh;max-height:none;overflow:auto;border:none;border-radius:0;background:radial-gradient(ellipse at 50% 40%,#483278,#191532 65%,#110f25)}
+#modal:has(#clawGame) nav,#page:has(#clawGame)>h2,body:has(#modal[open] #clawGame) :is(#snow,#home){display:none}
+#page:has(#clawGame){padding:0;display:grid;place-items:center;min-height:100%;animation:none}
+#clawGame{width:min(95vw,59dvh,520px);min-width:min(95vw,318px);padding:max(7px,env(safe-area-inset-top)) 0 max(9px,env(safe-area-inset-bottom));container-type:inline-size;outline:none;font:750 15px/1.1 system-ui;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#clawGame [hidden]{display:none!important}
+#clawGame button{font:inherit;transition:none;touch-action:none;translate:none;-webkit-tap-highlight-color:transparent;min-height:42px}
+.clawNav,#cAlbum,.console,.cArrows,#cShelf{display:flex;align-items:center}
+.clawNav{gap:2cqw;margin-bottom:2cqw}
+#clawGame .clawNav button{padding:0 3cqw;border:1px solid #ffffff36;background:#241d42;font-size:clamp(13px,3.8cqw,17px)}
+#cExit{margin-right:auto}
+#cHelp{width:42px}
+.cabinet{border-radius:8cqw 8cqw 5cqw 5cqw;background:linear-gradient(90deg,#9a0f3f,#fa4860 4%,#e42850 20%,#dd1641 75%,#fa4860 96%,#94133f);padding:2cqw 3.3cqw 3cqw;box-shadow:inset 0 1cqw #ffb499,inset 0 -1.6cqw #8a1437,0 1cqw #4b1539,0 3cqw 8cqw #0e0828}
+.marquee{position:relative;display:flex;align-items:center;justify-content:center;gap:3cqw;color:#ffdc76;text-shadow:0 .6cqw #a31b37;height:18cqw;background:linear-gradient(#c41645,#f33452);border: .55cqw solid #ff9965;border-radius:6cqw 6cqw 2cqw 2cqw;box-shadow:inset 0 0 3cqw #a80e36;margin-bottom:2cqw;font-size:5cqw}
+.marquee strong{font:italic 1000 7.7cqw/1 Georgia;letter-spacing:-.3cqw;color:#fff4c4;text-shadow:0 .55cqw #bc2446,0 1cqw #941034}
+.marquee:before,.marquee:after{content:"";position:absolute;inset:1cqw 4cqw auto;height:1.55cqw;background:radial-gradient(circle,#fffbd4 0 .58cqw,#ffda56 .62cqw,transparent .8cqw) center/5cqw 100%;filter:drop-shadow(0 0 3px #ffe364);animation:lamp .72s alternate infinite}
+.marquee:after{top:auto;bottom:.9cqw;animation-delay:-.72s}
+@keyframes lamp{to{opacity:.59}}
+.glass{position:relative;isolation:isolate;width:100%;aspect-ratio:400/366;border-radius:3cqw;background:linear-gradient(#282265,#705eae 47%,#fba2bf 90%);overflow:hidden;touch-action:none;cursor:ew-resize;box-shadow:0 0 0 1cqw #631534,0 1.5cqw #ff937a}
+.glass:after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 3cqw #12092fa8;background:linear-gradient(115deg,transparent 11%,#fff1 11% 13%,transparent 13% 14%,#fff1 14% 20%,transparent 20% 79%,#fff1 79% 81%,transparent 81%)}
+.cSky i{position:absolute;font:normal 5cqw Georgia;color:#ffefa3;animation:lamp 1.2s alternate infinite}
+.cCloud{position:absolute;inset:40% 0 7%;background:radial-gradient(circle at 8% 79%,#edbbdf 0 21%,transparent 21.3%),radial-gradient(circle at 28% 100%,#edbbdf 0 25%,transparent 25.3%),radial-gradient(circle at 88% 90%,#edbbdf 0 26%,transparent 26.3%),radial-gradient(circle at 56% 105%,#d998dc 0 42%,transparent 42.3%)}
+.rail{position:absolute;top:3%;width:100%;height:3.5%;background:linear-gradient(#66578c,#fff,#ada7cb,#372754);box-shadow:0 1cqw 1cqw #15133660}
+.belt,.cSlot,.cHatch{position:absolute;bottom:0;height:11%;border-top:1cqw solid #75f6dc;background:#21345e}
+.belt{left:22%;right:0;overflow:hidden}
+#cStrip{height:100%;width:calc(100% + 24px);background:repeating-linear-gradient(120deg,#48b4b1 0 10.3923px,#246083 10.3923px 20.7846px)}
+.cSlot,.cHatch{width:22%;height:18%;background:#261c47;border:1cqw solid #ffb261;border-bottom:0;border-radius:2cqw 2cqw 0 0}
+.cHatch{display:grid;place-items:center;height:11%;background:#a91241;color:#ffea99;font-size:3.25cqw;letter-spacing:.18cqw}
+#cCrane,.toyWindow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.toyWindow{clip-path:inset(0 0 0 22%)}
+.beltToy,#cCarry{position:absolute;top:68.03%;left:0;width:20%;aspect-ratio:1;will-change:transform}
+#cCarry{top:0}
+.plush{display:block;width:100%;aspect-ratio:1;background:url(premios.webp) no-repeat;background-size:400% 200%}
+#cGuide{position:absolute;top:25%;bottom:11%;width:0;border-left:.65cqw dashed #fff8ac}
+#cGuide:after{content:"";position:absolute;bottom:0;left:-7cqw;width:13cqw;height:2.4cqw;border-radius:100%;background:#ffdf63;box-shadow:0 0 3cqw #ffcc50}
+#cGuide.aligned{border-color:#66ffd4}
+#cGuide.aligned:after{background:#65ffd7;box-shadow:0 0 3cqw #25ffc0}
+.cNotice{position:absolute;top:48%;left:50%;translate:-50%;font-size:3.85cqw;color:white;padding:2cqw 4cqw;border-radius:10cqw;background:#271643da;white-space:nowrap;pointer-events:none}
+.cNotice:empty{display:none}
+.console{justify-content:space-between;margin:3cqw -1cqw 0;height:21cqw;padding:0 3.5cqw 1.5cqw;background:linear-gradient(#ffe5a7,#ffb66c);box-shadow:inset 0 .8cqw #fff6cf,inset 0 -1.2cqw #d4734d,0 .7cqw #912440;border-radius:3cqw}
+.cArrows{gap:1.7cqw}
+#clawGame .console button{padding:0;border:.55cqw solid #fff9;width:14cqw;height:13cqw;border-radius:4cqw;background:linear-gradient(#4bdad2,#078998);box-shadow:0 1.35cqw #12526e,0 2cqw 0 .45cqw #77363755,inset 0 .7cqw #fff4;color:white;font-size:5cqw;text-shadow:0 1px 2px #30254c}
+#clawGame #cPause{background:#4f3968;font-size:3.6cqw;width:18cqw;box-shadow:0 1cqw #261b43;height:11cqw}
+#clawGame #cDrop{width:26cqw;border-radius:12cqw;background:linear-gradient(#ff6a78,#df133b);box-shadow:0 1.4cqw #98153a,0 2cqw 0 .45cqw #77363755,inset 0 .7cqw #fff4;text-transform:uppercase;letter-spacing:.2cqw;font-weight:950}
+#clawGame #cDrop.lit{border-color:#9bffdb}
+#clawGame .console button:active:not(:disabled){transform:translateY(.95cqw)}
+#clawGame #cAlbum{background:none;border:0;width:100%;padding:0 1cqw;margin-top:3cqw;font-size:4cqw;gap:2cqw}
+#cCount{margin-left:auto;color:#ffdb87}
+#cShelf{gap:1cqw}
+#cShelf>div{flex:1;background:#ffffff14;border:1px solid #fff3;border-radius:2cqw}
+#cShelf .won{background:#ffc37238;border-color:#ffc878}
+.missing .plush{filter:grayscale(1);opacity:.45}
+.cList{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;font-weight:bold}
+.cList .plush{max-width:95px;margin:auto}
+.cWin .plush{width:min(46vw,25dvh);margin:10px auto;animation:toyWin .55s both}
+.cWin h3{margin:8px}
+@keyframes toyWin{0%{transform:translateY(60px) scale(.25) rotate(-18deg)}70%{transform:scale(1.09) rotate(6deg)}100%{transform:none}}
+@media(max-height:500px) and (orientation:landscape){
+ #clawGame{min-width:0;width:min(56dvh,43vw);margin-right:40vw}
+ .console{position:fixed;right:4vw;width:39vw;top:40%;height:23dvh}
+ .clawNav{position:fixed;right:4vw;top:10%;width:39vw}
+ #clawGame #cAlbum,#cShelf{position:fixed;right:4vw;top:66%;width:39vw;font-size:15px}
+ #cShelf{top:80%}
+ #clawGame .console button{width:7vw;font-size:15px}
+ #clawGame #cPause{font-size:12px;width:8vw}
+ #clawGame #cDrop{width:12vw;font-size:14px}
+}
